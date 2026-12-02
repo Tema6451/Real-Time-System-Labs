@@ -1,0 +1,15 @@
+cmake_minimum_required(VERSION 3.25)
+project(RealTimeSystemLabs LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)   
+
+if(MSVC)
+    add_compile_options(/utf-8)
+endif()
+
+# --- Lab 1 ---
+add_executable(lab1_task1 Lab1/Task1/main.cpp)
+add_executable(lab1_task2 Lab1/Task2/main.cpp)
+add_executable(lab1_task3 Lab1/Task3/main.cpp)

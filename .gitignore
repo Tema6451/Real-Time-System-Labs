@@ -1,0 +1,22 @@
+# --- Build / CMake ---
+/out/
+/build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.obj
+*.o
+*.exe
+
+# --- Visual Studio ---
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+CMakeUserPresets.json
+
+# --- OS ---
+Thumbs.db
+.DS_Store
