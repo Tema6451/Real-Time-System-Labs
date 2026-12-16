@@ -1,10 +1,35 @@
 #include <iostream>
-#include <windows.h> 
+#include <time.h>
 
-int main() {
-    SetConsoleOutputCP(CP_UTF8);
-    SetConsoleCP(CP_UTF8);
+int factorial(int n)
+{
+    int result = 1;
 
-    std::cout << "Lab1 Task2 работает!\n";
+    for (int i = 2; i <= n; i++)
+    {
+        result *= i;
+    }
+
+    return result;
+}
+
+int main()
+{
+    volatile int n = 10;
+    volatile int result = 0;
+
+    clock_t start = clock();
+
+    for (int i = 0; i < 10000000; i++)
+    {
+        result = factorial(n);
+    }
+
+    clock_t end = clock();
+    double seconds = (double)(end - start) / CLOCKS_PER_SEC;
+
+    std::cout << "10! = " << result << std::endl;
+    std::cout << "Time: " << seconds << " sec." << std::endl;
+
     return 0;
 }
