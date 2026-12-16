@@ -1,10 +1,21 @@
+
 #include <iostream>
-#include <windows.h> 
+#include <string>
 
-int main() {
-    SetConsoleOutputCP(CP_UTF8); 
-    SetConsoleCP(CP_UTF8);
+int main()
+{
+    std::string s = "01234";
 
-    std::cout << "Lab1 Task1 работает!\n";
+    for (unsigned int i = s.size() - 1; i >= 0; i--)
+    {
+        if (i >= s.size())
+        {
+            std::cout << "i = " << i << std::endl;
+            break;
+        }
+
+        std::cout << s[i] << std::endl;
+    }
+
     return 0;
 }
