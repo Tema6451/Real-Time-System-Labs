@@ -13,3 +13,6 @@ endif()
 add_executable(lab1_task1 Lab1/Task1/main.cpp)
 add_executable(lab1_task2 Lab1/Task2/main.cpp)
 add_executable(lab1_task3 Lab1/Task3/main.cpp)
+
+# --- Lab 2 ---
+add_executable(lab2 Lab2/main.cpp)
