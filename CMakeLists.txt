@@ -16,3 +16,6 @@ add_executable(lab1_task3 Lab1/Task3/main.cpp)
 
 # --- Lab 2 ---
 add_executable(lab2 Lab2/main.cpp)
+
+# --- Lab 3 ---
+add_executable(lab3 Lab3/main.cpp)
