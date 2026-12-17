@@ -19,3 +19,6 @@ add_executable(lab2 Lab2/main.cpp)
 
 # --- Lab 3 ---
 add_executable(lab3 Lab3/main.cpp)
+
+# --- Lab 4 ---
+add_executable(lab4 Lab4/main.cpp)
