@@ -55,7 +55,6 @@ namespace std
     };
 }
 
-// Корутинная функция
 task long_computation(int steps)
 {
     for (int i = 1; i <= steps; ++i)
@@ -67,7 +66,6 @@ task long_computation(int steps)
     co_return;
 }
 
-// Вывод прогресса
 void print_progress(int current, int total)
 {
     const std::string name = "TIMONOV";
