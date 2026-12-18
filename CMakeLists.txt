@@ -34,3 +34,8 @@ set_target_properties(lab6_task1 lab6_task2 PROPERTIES
     CXX_STANDARD 20
     CXX_STANDARD_REQUIRED ON
 )
+
+add_executable(lab7_udp_server Lab7/UDPServer/main.cpp)
+add_executable(lab7_udp_client Lab7/UDPClient/main.cpp)
+add_executable(lab7_tcp_server Lab7/TCPServer/main.cpp)
+add_executable(lab7_tcp_client Lab7/TCPClient/main.cpp)
