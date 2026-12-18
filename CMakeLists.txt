@@ -25,3 +25,12 @@ add_executable(lab4 Lab4/main.cpp)
 
 # --- Lab 5 ---
 add_executable(lab5 Lab5/main.cpp)
+
+# --- Lab 6 ---
+add_executable(lab6_task1 Lab6/Task1/main.cpp)
+add_executable(lab6_task2 Lab6/Task2/main.cpp)
+
+set_target_properties(lab6_task1 lab6_task2 PROPERTIES
+    CXX_STANDARD 20
+    CXX_STANDARD_REQUIRED ON
+)
